@@ -1,0 +1,7 @@
+panel,series,file_column,file_values,file_values_reproduced,plotted_markers_measured,file_values_with_a_marker_measured,agree_within_tol,tol,max_abs_plotted_minus_file,max_abs_file_minus_nearest_integer,markers_within_tol_of_an_integer
+S11a,SOC only,C_K (SOC only),16,16,16,16,4,0.004,0.0191,0.0191,16
+S11a,Sublattice only,C_K (sublattice only),16,16,5,5,1,0.004,0.0192,0.0222,5
+S11a,SOC + sublattice,C_K (SOC + sublattice),16,16,16,16,4,0.004,0.0242,0.0196,14
+S11b,SOC only,gap (SOC only) (meV),31,31,30,30,30,0.004,0.0010,0.4929,
+S11b,Sublattice only,gap (sublattice only) (meV),31,31,29,29,29,0.004,0.0012,0.0084,
+S11b,SOC + sublattice,gap (SOC + sublattice) (meV),31,31,16,16,16,0.004,0.0007,0.4843,

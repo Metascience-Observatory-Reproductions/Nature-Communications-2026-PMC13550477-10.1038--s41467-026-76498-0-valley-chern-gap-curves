@@ -1,0 +1,204 @@
+sheet,sheet_row,Phi (deg),column,seed,draw,published,generated,diff,printed_decimals
+Supplementary Figure 11a,5,0,C_K (SOC only),42,0,2.004,2.00397371322409,2.63e-05,4
+Supplementary Figure 11a,6,2,C_K (SOC only),42,1,1.9988,1.998824753440045,-2.48e-05,4
+Supplementary Figure 11a,7,4,C_K (SOC only),42,2,2.0058,2.0058291968429063,-2.92e-05,4
+Supplementary Figure 11a,8,6,C_K (SOC only),42,3,2.0145,2.014468783635876,3.12e-05,4
+Supplementary Figure 11a,9,8,C_K (SOC only),42,4,1.9977,1.9976584662527666,4.15e-05,4
+Supplementary Figure 11a,10,10,C_K (SOC only),42,5,-0.0023,-0.0023413695694918055,4.14e-05,4
+Supplementary Figure 11a,11,12,C_K (SOC only),42,6,0.0158,0.015792128155073915,7.87e-06,4
+Supplementary Figure 11a,12,14,C_K (SOC only),42,7,0.0077,0.007674347291529088,2.57e-05,4
+Supplementary Figure 11a,13,16,C_K (SOC only),42,8,-0.0047,-0.004694743859349522,-5.26e-06,4
+Supplementary Figure 11a,14,18,C_K (SOC only),42,9,0.0054,0.005425600435859647,-2.56e-05,4
+Supplementary Figure 11a,15,20,C_K (SOC only),42,10,-0.0046,-0.0046341769281246226,3.42e-05,4
+Supplementary Figure 11a,16,22,C_K (SOC only),42,11,-0.0047,-0.004657297535702569,-4.27e-05,4
+Supplementary Figure 11a,17,24,C_K (SOC only),42,12,0.0024,0.002419622715660341,-1.96e-05,4
+Supplementary Figure 11a,18,26,C_K (SOC only),42,13,-0.0191,-0.01913280244657798,3.28e-05,4
+Supplementary Figure 11a,19,28,C_K (SOC only),42,14,-0.0172,-0.01724917832513033,4.92e-05,4
+Supplementary Figure 11a,20,30,C_K (SOC only),42,15,-0.0056,-0.005622875292409727,2.29e-05,4
+Supplementary Figure 11a,5,0,C_K (sublattice only),42,16,-0.0122,-0.012153973444013085,-4.60e-05,4
+Supplementary Figure 11a,6,2,C_K (sublattice only),42,17,0.0038,0.0037709679911432864,2.90e-05,4
+Supplementary Figure 11a,7,4,C_K (sublattice only),42,18,-0.0109,-0.01089628890625453,-3.71e-06,4
+Supplementary Figure 11a,8,6,C_K (sublattice only),42,19,-0.0169,-0.016947644416023498,4.76e-05,4
+Supplementary Figure 11a,9,8,C_K (sublattice only),42,20,0.0176,0.017587785227058648,1.22e-05,4
+Supplementary Figure 11a,10,10,C_K (sublattice only),42,21,-0.0027,-0.002709315605838428,9.32e-06,4
+Supplementary Figure 11a,11,12,C_K (sublattice only),42,22,0.0008,0.0008103384562550861,-1.03e-05,4
+Supplementary Figure 11a,12,14,C_K (sublattice only),42,23,-0.0171,-0.01709697823456148,-3.02e-06,4
+Supplementary Figure 11a,13,16,C_K (sublattice only),42,24,-0.0065,-0.006532592694302192,3.26e-05,4
+Supplementary Figure 11a,14,18,C_K (sublattice only),42,25,0.0013,0.001331071076518393,-3.11e-05,4
+Supplementary Figure 11a,15,20,C_K (sublattice only),42,26,-0.0138,-0.013811922929067634,1.19e-05,4
+Supplementary Figure 11a,16,22,C_K (sublattice only),42,27,0.0045,0.0045083762201480635,-8.38e-06,4
+Supplementary Figure 11a,17,24,C_K (sublattice only),42,28,-0.0072,-0.00720766427902566,7.66e-06,4
+Supplementary Figure 11a,18,26,C_K (sublattice only),42,29,-0.0035,-0.0035003249975193215,3.25e-07,4
+Supplementary Figure 11a,19,28,C_K (sublattice only),42,30,-0.0072,-0.007220479346752763,2.05e-05,4
+Supplementary Figure 11a,20,30,C_K (sublattice only),42,31,0.0222,0.022227338214107255,-2.73e-05,4
+Supplementary Figure 11a,5,0,C_K (SOC + sublattice),42,32,1.9999,1.9998650277526206,3.50e-05,4
+Supplementary Figure 11a,6,2,C_K (SOC + sublattice),42,33,1.9889,1.988894035245963,5.96e-06,4
+Supplementary Figure 11a,7,4,C_K (SOC + sublattice),42,34,2.009,2.009047994033135,-4.80e-05,4
+Supplementary Figure 11a,8,6,C_K (SOC + sublattice),42,35,1.986,1.9859602980253332,3.97e-05,4
+Supplementary Figure 11a,9,8,C_K (SOC + sublattice),42,36,2.0025,2.002506363140057,-6.36e-06,4
+Supplementary Figure 11a,10,10,C_K (SOC + sublattice),42,37,-0.0196,-0.019596701238797757,-3.30e-06,4
+Supplementary Figure 11a,11,12,C_K (SOC + sublattice),42,38,-0.0133,-0.013281860488984306,-1.81e-05,4
+Supplementary Figure 11a,12,14,C_K (SOC + sublattice),42,39,0.002,0.0019686123586912354,3.14e-05,4
+Supplementary Figure 11a,13,16,C_K (SOC + sublattice),42,40,0.0074,0.007384665799954104,1.53e-05,4
+Supplementary Figure 11a,14,18,C_K (SOC + sublattice),42,41,0.0017,0.001713682811899705,-1.37e-05,4
+Supplementary Figure 11a,15,20,C_K (SOC + sublattice),42,42,-0.0012,-0.0011564828238824054,-4.35e-05,4
+Supplementary Figure 11a,16,22,C_K (SOC + sublattice),42,43,-0.003,-0.0030110369558928878,1.10e-05,4
+Supplementary Figure 11a,17,24,C_K (SOC + sublattice),42,44,-0.0148,-0.014785219903674275,-1.48e-05,4
+Supplementary Figure 11a,18,26,C_K (SOC + sublattice),42,45,-0.0072,-0.0071984420839470865,-1.56e-06,4
+Supplementary Figure 11a,19,28,C_K (SOC + sublattice),42,46,-0.0046,-0.004606387709597875,6.39e-06,4
+Supplementary Figure 11a,20,30,C_K (SOC + sublattice),42,47,0.0106,0.010571222262189157,2.88e-05,4
+Supplementary Figure 11b,5,0,gap (SOC only) (meV),123,0,1.1859,1.1859006666883463,-6.67e-07,5
+Supplementary Figure 11b,6,1,gap (SOC only) (meV),123,1,1.19582,1.1958212615872683,-1.26e-06,5
+Supplementary Figure 11b,7,2,gap (SOC only) (meV),123,2,1.14206,1.1420648249555834,-4.82e-06,5
+Supplementary Figure 11b,8,3,gap (SOC only) (meV),123,3,1.04542,1.0454244439074514,-4.44e-06,5
+Supplementary Figure 11b,9,4,gap (SOC only) (meV),123,4,0.95161,0.9516086389761933,1.36e-06,5
+Supplementary Figure 11b,10,5,gap (SOC only) (meV),123,5,0.84393,0.8439295615528704,4.38e-07,5
+Supplementary Figure 11b,11,6,gap (SOC only) (meV),123,6,0.63143,0.6314297622539251,2.38e-07,5
+Supplementary Figure 11b,12,7,gap (SOC only) (meV),123,7,0.46317,0.46316597385089814,4.03e-06,5
+Supplementary Figure 11b,13,8,gap (SOC only) (meV),123,8,0.26312,0.26311950310102905,4.97e-07,5
+Supplementary Figure 11b,14,9,gap (SOC only) (meV),123,9,0,0.0,0,5
+Supplementary Figure 11b,15,10,gap (SOC only) (meV),123,10,0.00684,0.006842038422892861,-2.04e-06,5
+Supplementary Figure 11b,16,11,gap (SOC only) (meV),123,11,0.03027,0.03026506611852361,4.93e-06,5
+Supplementary Figure 11b,17,12,gap (SOC only) (meV),123,12,0.06709,0.06709039340154373,-3.93e-07,5
+Supplementary Figure 11b,18,13,gap (SOC only) (meV),123,13,0.06065,0.06064951367862238,4.86e-07,5
+Supplementary Figure 11b,19,14,gap (SOC only) (meV),123,14,0.08339,0.0833892357108314,7.64e-07,5
+Supplementary Figure 11b,20,15,gap (SOC only) (meV),123,15,0.10513,0.10512763049367,2.37e-06,5
+Supplementary Figure 11b,21,16,gap (SOC only) (meV),123,16,0.1596,0.15959671169041126,3.29e-06,5
+Supplementary Figure 11b,22,17,gap (SOC only) (meV),123,17,0.18325,0.18325311295080368,-3.11e-06,5
+Supplementary Figure 11b,23,18,gap (SOC only) (meV),123,18,0.19398,0.19398140991208337,-1.41e-06,5
+Supplementary Figure 11b,24,19,gap (SOC only) (meV),123,19,0.21245,0.21245473029410275,-4.73e-06,5
+Supplementary Figure 11b,25,20,gap (SOC only) (meV),123,20,0.24345,0.24345233742377556,-2.34e-06,5
+Supplementary Figure 11b,26,21,gap (SOC only) (meV),123,21,0.2801,0.28009839900710226,1.60e-06,5
+Supplementary Figure 11b,27,22,gap (SOC only) (meV),123,22,0.27933,0.2793319222467119,-1.92e-06,5
+Supplementary Figure 11b,28,23,gap (SOC only) (meV),123,23,0.33369,0.3336930933232257,-3.09e-06,5
+Supplementary Figure 11b,29,24,gap (SOC only) (meV),123,24,0.33415,0.3341471498750641,2.85e-06,5
+Supplementary Figure 11b,30,25,gap (SOC only) (meV),123,25,0.37166,0.3716594694220674,5.31e-07,5
+Supplementary Figure 11b,31,26,gap (SOC only) (meV),123,26,0.42074,0.42074216237196865,-2.16e-06,5
+Supplementary Figure 11b,32,27,gap (SOC only) (meV),123,27,0.4236,0.42359906708617057,9.33e-07,5
+Supplementary Figure 11b,33,28,gap (SOC only) (meV),123,28,0.47021,0.4702060119101647,3.99e-06,5
+Supplementary Figure 11b,34,29,gap (SOC only) (meV),123,29,0.49286,0.49286128201693813,-1.28e-06,5
+Supplementary Figure 11b,35,30,gap (SOC only) (meV),123,30,0.53154,0.5315364820666535,3.52e-06,5
+Supplementary Figure 11b,5,0,gap (sublattice only) (meV),123,31,0.008396,0.008395767316382174,2.33e-07,6
+Supplementary Figure 11b,6,1,gap (sublattice only) (meV),123,32,0.005315,0.0053145993135295415,4.01e-07,6
+Supplementary Figure 11b,7,2,gap (sublattice only) (meV),123,33,0.0021,0.002099631703793752,3.68e-07,6
+Supplementary Figure 11b,8,3,gap (sublattice only) (meV),123,34,0.002782,0.0027823872952757473,-3.87e-07,6
+Supplementary Figure 11b,9,4,gap (sublattice only) (meV),123,35,0.000521,0.0005209070483706474,9.30e-08,6
+Supplementary Figure 11b,10,5,gap (sublattice only) (meV),123,36,9e-06,8.537747690433059e-06,4.62e-07,6
+Supplementary Figure 11b,11,6,gap (sublattice only) (meV),123,37,0.002065,0.0020646681333068547,3.32e-07,6
+Supplementary Figure 11b,12,7,gap (sublattice only) (meV),123,38,0.002639,0.0026386090290271558,3.91e-07,6
+Supplementary Figure 11b,13,8,gap (sublattice only) (meV),123,39,0.000851,0.000850881971421873,1.18e-07,6
+Supplementary Figure 11b,14,9,gap (sublattice only) (meV),123,40,0.002416,0.0024160995541968474,-9.96e-08,6
+Supplementary Figure 11b,15,10,gap (sublattice only) (meV),123,41,0.005183,0.005183008482361822,-8.48e-09,6
+Supplementary Figure 11b,16,11,gap (sublattice only) (meV),123,42,0.001173,0.0011726993812653029,3.01e-07,6
+Supplementary Figure 11b,17,12,gap (sublattice only) (meV),123,43,0.001721,0.0017214175872151732,-4.18e-07,6
+Supplementary Figure 11b,18,13,gap (sublattice only) (meV),123,44,0.001016,0.0010157671529994045,2.33e-07,6
+Supplementary Figure 11b,19,14,gap (sublattice only) (meV),123,45,3.5e-05,3.5491483436459284e-05,-4.91e-07,6
+Supplementary Figure 11b,20,15,gap (sublattice only) (meV),123,46,0.007177,0.007177095797813178,-9.58e-08,6
+Supplementary Figure 11b,21,16,gap (sublattice only) (meV),123,47,0.001239,0.0012387364809263363,2.64e-07,6
+Supplementary Figure 11b,22,17,gap (sublattice only) (meV),123,48,0.002936,0.0029362080178120397,-2.08e-07,6
+Supplementary Figure 11b,23,18,gap (sublattice only) (meV),123,49,0.006714,0.006714430015493858,-4.30e-07,6
+Supplementary Figure 11b,24,19,gap (sublattice only) (meV),123,50,0.003882,0.0038822559694837466,-2.56e-07,6
+Supplementary Figure 11b,25,20,gap (sublattice only) (meV),123,51,0.003116,0.0031163646306148606,-3.65e-07,6
+Supplementary Figure 11b,26,21,gap (sublattice only) (meV),123,52,0.005231,0.005231136675368792,-1.37e-07,6
+Supplementary Figure 11b,27,22,gap (sublattice only) (meV),123,53,0.002394,0.002394188205723188,-1.88e-07,6
+Supplementary Figure 11b,28,23,gap (sublattice only) (meV),123,54,8.9e-05,8.904969090999066e-05,-4.97e-08,6
+Supplementary Figure 11b,29,24,gap (sublattice only) (meV),123,55,0.003208,0.003207947908273046,5.21e-08,6
+Supplementary Figure 11b,30,25,gap (sublattice only) (meV),123,56,0.002672,0.0026721191738795125,-1.19e-07,6
+Supplementary Figure 11b,31,26,gap (sublattice only) (meV),123,57,0.005265,0.005264658545943329,3.41e-07,6
+Supplementary Figure 11b,32,27,gap (sublattice only) (meV),123,58,0.004487,0.004486932411100408,6.76e-08,6
+Supplementary Figure 11b,33,28,gap (sublattice only) (meV),123,59,0.003208,0.0032081780091172104,-1.78e-07,6
+Supplementary Figure 11b,34,29,gap (sublattice only) (meV),123,60,0.002318,0.0023181261427415744,-1.26e-07,6
+Supplementary Figure 11b,35,30,gap (sublattice only) (meV),123,61,0.002385,0.0023845880033796546,4.12e-07,6
+Supplementary Figure 11b,5,0,gap (SOC + sublattice) (meV),123,93,1.26714,1.2671408509095872,-8.51e-07,5
+Supplementary Figure 11b,6,1,gap (SOC + sublattice) (meV),123,94,1.23421,1.234212763154994,-2.76e-06,5
+Supplementary Figure 11b,7,2,gap (SOC + sublattice) (meV),123,95,1.20633,1.2063259132209312,4.09e-06,5
+Supplementary Figure 11b,8,3,gap (SOC + sublattice) (meV),123,96,1.10727,1.1072720043154003,-2.00e-06,5
+Supplementary Figure 11b,9,4,gap (SOC + sublattice) (meV),123,97,1.00108,1.0010759850188868,4.01e-06,5
+Supplementary Figure 11b,10,5,gap (SOC + sublattice) (meV),123,98,0.89024,0.8902397223849785,2.78e-07,5
+Supplementary Figure 11b,11,6,gap (SOC + sublattice) (meV),123,99,0.72085,0.7208456360907688,4.36e-06,5
+Supplementary Figure 11b,12,7,gap (SOC + sublattice) (meV),123,100,0.54471,0.5447081615549811,1.84e-06,5
+Supplementary Figure 11b,13,8,gap (SOC + sublattice) (meV),123,101,0.29729,0.29729188585287636,-1.89e-06,5
+Supplementary Figure 11b,14,9,gap (SOC + sublattice) (meV),123,102,0.0866,0.08660401402013661,-4.01e-06,5
+Supplementary Figure 11b,15,10,gap (SOC + sublattice) (meV),123,103,0.04236,0.04235598969891227,4.01e-06,5
+Supplementary Figure 11b,16,11,gap (SOC + sublattice) (meV),123,104,0.02811,0.028114377373081964,-4.38e-06,5
+Supplementary Figure 11b,17,12,gap (SOC + sublattice) (meV),123,105,0.0475,0.04750134604657809,-1.35e-06,5
+Supplementary Figure 11b,18,13,gap (SOC + sublattice) (meV),123,106,0.06932,0.06932498505364935,-4.99e-06,5
+Supplementary Figure 11b,19,14,gap (SOC + sublattice) (meV),123,107,0.06625,0.06624739837561706,2.60e-06,5
+Supplementary Figure 11b,20,15,gap (SOC + sublattice) (meV),123,108,0.11641,0.11640883448463563,1.17e-06,5
+Supplementary Figure 11b,21,16,gap (SOC + sublattice) (meV),123,109,0.11596,0.11595514802160461,4.85e-06,5
+Supplementary Figure 11b,22,17,gap (SOC + sublattice) (meV),123,110,0.15517,0.1551683454169936,1.65e-06,5
+Supplementary Figure 11b,23,18,gap (SOC + sublattice) (meV),123,111,0.20138,0.20138207260686364,-2.07e-06,5
+Supplementary Figure 11b,24,19,gap (SOC + sublattice) (meV),123,112,0.20483,0.20482715142320893,2.85e-06,5
+Supplementary Figure 11b,25,20,gap (SOC + sublattice) (meV),123,113,0.24779,0.24778733483068563,2.67e-06,5
+Supplementary Figure 11b,26,21,gap (SOC + sublattice) (meV),123,114,0.28291,0.28291120076743886,-1.20e-06,5
+Supplementary Figure 11b,27,22,gap (SOC + sublattice) (meV),123,115,0.30387,0.30387315209127475,-3.15e-06,5
+Supplementary Figure 11b,28,23,gap (SOC + sublattice) (meV),123,116,0.31455,0.31454915710120235,8.43e-07,5
+Supplementary Figure 11b,29,24,gap (SOC + sublattice) (meV),123,117,0.3581,0.35810193719544303,-1.94e-06,5
+Supplementary Figure 11b,30,25,gap (SOC + sublattice) (meV),123,118,0.41723,0.4172292846499483,7.15e-07,5
+Supplementary Figure 11b,31,26,gap (SOC + sublattice) (meV),123,119,0.40149,0.40148743258471875,2.57e-06,5
+Supplementary Figure 11b,32,27,gap (SOC + sublattice) (meV),123,120,0.45491,0.45490920181413724,7.98e-07,5
+Supplementary Figure 11b,33,28,gap (SOC + sublattice) (meV),123,121,0.48429,0.48429411823939794,-4.12e-06,5
+Supplementary Figure 11b,34,29,gap (SOC + sublattice) (meV),123,122,0.52525,0.5252496628799879,3.37e-07,5
+Supplementary Figure 11b,35,30,gap (SOC + sublattice) (meV),123,123,0.56575,0.5657509343621236,-9.34e-07,5
+Supplementary Figure 11b,5,0,"gap (sublattice only, Semenoff) (meV)",123,62,0.35251,0.3525141759560549,-4.18e-06,5
+Supplementary Figure 11b,6,1,"gap (sublattice only, Semenoff) (meV)",123,63,0.33939,0.33938987632047635,1.24e-07,5
+Supplementary Figure 11b,7,2,"gap (sublattice only, Semenoff) (meV)",123,64,0.36134,0.3613383923718148,1.61e-06,5
+Supplementary Figure 11b,8,3,"gap (sublattice only, Semenoff) (meV)",123,65,0.35646,0.3564578922766285,2.11e-06,5
+Supplementary Figure 11b,9,4,"gap (sublattice only, Semenoff) (meV)",123,66,0.35036,0.35036392064504873,-3.92e-06,5
+Supplementary Figure 11b,10,5,"gap (sublattice only, Semenoff) (meV)",123,67,0.34814,0.34813526351212465,4.74e-06,5
+Supplementary Figure 11b,11,6,"gap (sublattice only, Semenoff) (meV)",123,68,0.34041,0.3404135908423937,-3.59e-06,5
+Supplementary Figure 11b,12,7,"gap (sublattice only, Semenoff) (meV)",123,69,0.3516,0.351596192588469,3.81e-06,5
+Supplementary Figure 11b,13,8,"gap (sublattice only, Semenoff) (meV)",123,70,0.35375,0.3537475129555651,2.49e-06,5
+Supplementary Figure 11b,14,9,"gap (sublattice only, Semenoff) (meV)",123,71,0.34335,0.34335076012605376,-7.60e-07,5
+Supplementary Figure 11b,15,10,"gap (sublattice only, Semenoff) (meV)",123,72,0.3593,0.3592976323927962,2.37e-06,5
+Supplementary Figure 11b,16,11,"gap (sublattice only, Semenoff) (meV)",123,73,0.34122,0.34122237562813573,-2.38e-06,5
+Supplementary Figure 11b,17,12,"gap (sublattice only, Semenoff) (meV)",123,74,0.33302,0.33301519719966044,4.80e-06,5
+Supplementary Figure 11b,18,13,"gap (sublattice only, Semenoff) (meV)",123,75,0.35832,0.3583178167271416,2.18e-06,5
+Supplementary Figure 11b,19,14,"gap (sublattice only, Semenoff) (meV)",123,76,0.34677,0.3467730716951831,-3.07e-06,5
+Supplementary Figure 11b,20,15,"gap (sublattice only, Semenoff) (meV)",123,77,0.34899,0.3489917633174959,-1.76e-06,5
+Supplementary Figure 11b,21,16,"gap (sublattice only, Semenoff) (meV)",123,78,0.3433,0.34329986621739955,1.34e-07,5
+Supplementary Figure 11b,22,17,"gap (sublattice only, Semenoff) (meV)",123,79,0.33715,0.33715229791426077,-2.30e-06,5
+Supplementary Figure 11b,23,18,"gap (sublattice only, Semenoff) (meV)",123,80,0.36004,0.3600418989977937,-1.90e-06,5
+Supplementary Figure 11b,24,19,"gap (sublattice only, Semenoff) (meV)",123,81,0.34449,0.3444890481292246,9.52e-07,5
+Supplementary Figure 11b,25,20,"gap (sublattice only, Semenoff) (meV)",123,82,0.36329,0.3632876199051835,2.38e-06,5
+Supplementary Figure 11b,26,21,"gap (sublattice only, Semenoff) (meV)",123,83,0.35646,0.3564584654896858,1.53e-06,5
+Supplementary Figure 11b,27,22,"gap (sublattice only, Semenoff) (meV)",123,84,0.34748,0.3474819348262603,-1.93e-06,5
+Supplementary Figure 11b,28,23,"gap (sublattice only, Semenoff) (meV)",123,85,0.34131,0.34131278079098504,-2.78e-06,5
+Supplementary Figure 11b,29,24,"gap (sublattice only, Semenoff) (meV)",123,86,0.34414,0.3441403041062363,-3.04e-07,5
+Supplementary Figure 11b,30,25,"gap (sublattice only, Semenoff) (meV)",123,87,0.3403,0.3402998149512386,1.85e-07,5
+Supplementary Figure 11b,31,26,"gap (sublattice only, Semenoff) (meV)",123,88,0.3667,0.3666969068767055,3.09e-06,5
+Supplementary Figure 11b,32,27,"gap (sublattice only, Semenoff) (meV)",123,89,0.35132,0.35131552984183856,4.47e-06,5
+Supplementary Figure 11b,33,28,"gap (sublattice only, Semenoff) (meV)",123,90,0.3592,0.35920164434037305,-1.64e-06,5
+Supplementary Figure 11b,34,29,"gap (sublattice only, Semenoff) (meV)",123,91,0.33986,0.33986118360791817,-1.18e-06,5
+Supplementary Figure 11b,35,30,"gap (sublattice only, Semenoff) (meV)",123,92,0.35145,0.351448281036776,1.72e-06,5
+Supplementary Figure 11b,5,0,lambda_I ~ cos(3Phi) (meV),,,2,2.0,0,5
+Supplementary Figure 11b,6,1,lambda_I ~ cos(3Phi) (meV),,,1.99726,1.9972590695091477,9.30e-07,5
+Supplementary Figure 11b,7,2,lambda_I ~ cos(3Phi) (meV),,,1.98904,1.9890437907365466,-3.79e-06,5
+Supplementary Figure 11b,8,3,lambda_I ~ cos(3Phi) (meV),,,1.97538,1.9753766811902755,3.32e-06,5
+Supplementary Figure 11b,9,4,lambda_I ~ cos(3Phi) (meV),,,1.9563,1.9562952014676114,4.80e-06,5
+Supplementary Figure 11b,10,5,lambda_I ~ cos(3Phi) (meV),,,1.93185,1.9318516525781366,-1.65e-06,5
+Supplementary Figure 11b,11,6,lambda_I ~ cos(3Phi) (meV),,,1.90211,1.902113032590307,-3.03e-06,5
+Supplementary Figure 11b,12,7,lambda_I ~ cos(3Phi) (meV),,,1.86716,1.8671608529944035,-8.53e-07,5
+Supplementary Figure 11b,13,8,lambda_I ~ cos(3Phi) (meV),,,1.82709,1.8270909152852017,-9.15e-07,5
+Supplementary Figure 11b,14,9,lambda_I ~ cos(3Phi) (meV),,,1.78201,1.7820130483767358,-3.05e-06,5
+Supplementary Figure 11b,15,10,lambda_I ~ cos(3Phi) (meV),,,1.73205,1.7320508075688774,-8.08e-07,5
+Supplementary Figure 11b,16,11,lambda_I ~ cos(3Phi) (meV),,,1.67734,1.677341135890848,-1.14e-06,5
+Supplementary Figure 11b,17,12,lambda_I ~ cos(3Phi) (meV),,,1.61803,1.618033988749895,-3.99e-06,5
+Supplementary Figure 11b,18,13,lambda_I ~ cos(3Phi) (meV),,,1.55429,1.5542919229139418,-1.92e-06,5
+Supplementary Figure 11b,19,14,lambda_I ~ cos(3Phi) (meV),,,1.48629,1.4862896509547885,3.49e-07,5
+Supplementary Figure 11b,20,15,lambda_I ~ cos(3Phi) (meV),,,1.41421,1.4142135623730951,-3.56e-06,5
+Supplementary Figure 11b,21,16,lambda_I ~ cos(3Phi) (meV),,,1.33826,1.3382612127177165,-1.21e-06,5
+Supplementary Figure 11b,22,17,lambda_I ~ cos(3Phi) (meV),,,1.25864,1.258640782099675,-7.82e-07,5
+Supplementary Figure 11b,23,18,lambda_I ~ cos(3Phi) (meV),,,1.17557,1.1755705045849463,-5.05e-07,5
+Supplementary Figure 11b,24,19,lambda_I ~ cos(3Phi) (meV),,,1.08928,1.0892780700300542,1.93e-06,5
+Supplementary Figure 11b,25,20,lambda_I ~ cos(3Phi) (meV),,,1,1.0000000000000002,-2.22e-16,5
+Supplementary Figure 11b,26,21,lambda_I ~ cos(3Phi) (meV),,,0.90798,0.9079809994790936,-9.99e-07,5
+Supplementary Figure 11b,27,22,lambda_I ~ cos(3Phi) (meV),,,0.81347,0.8134732861516004,-3.29e-06,5
+Supplementary Figure 11b,28,23,lambda_I ~ cos(3Phi) (meV),,,0.71674,0.7167358990906008,4.10e-06,5
+Supplementary Figure 11b,29,24,lambda_I ~ cos(3Phi) (meV),,,0.61803,0.6180339887498949,-3.99e-06,5
+Supplementary Figure 11b,30,25,lambda_I ~ cos(3Phi) (meV),,,0.51764,0.5176380902050415,1.91e-06,5
+Supplementary Figure 11b,31,26,lambda_I ~ cos(3Phi) (meV),,,0.41582,0.4158233816355189,-3.38e-06,5
+Supplementary Figure 11b,32,27,lambda_I ~ cos(3Phi) (meV),,,0.31287,0.31286893008046185,1.07e-06,5
+Supplementary Figure 11b,33,28,lambda_I ~ cos(3Phi) (meV),,,0.20906,0.20905692653530691,3.07e-06,5
+Supplementary Figure 11b,34,29,lambda_I ~ cos(3Phi) (meV),,,0.10467,0.10467191248588793,-1.91e-06,5
+Supplementary Figure 11b,35,30,lambda_I ~ cos(3Phi) (meV),,,0,1.2246467991473532e-16,-1.22e-16,5
