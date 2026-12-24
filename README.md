@@ -3,9 +3,9 @@
 **Summary**
 
 - The Source Data file for Supplementary Fig. 11 has two sheets: the valley Chern number C_K (11a) and the minimum spin-split subband gap (11b), each against the WSe2 alignment angle Φ for three model scenarios. All 172 gap and Chern-number cells are reproduced by NumPy normal draws: seed 42 for sheet 11a (draws 0-47), seed 123 for sheet 11b (draws 0-123). The 31 λ_I cells equal 2.0·cos(3Φ).
-- Sheet 11a: each C_K cell is +2 (Φ < 9°) or 0 (Φ > 9°) plus 0.01-0.012 × a normal draw. Sheet 11b: each gap cell is a straight line in λ_I with a kink at Φ = 9° (9.3° for SOC + sublattice), plus 0.012 × a normal draw. The sublattice-only gap is |0.003 × draw| and the "Semenoff" gap is 0.35 + 0.008 × draw.
+- Sheet 11a: each SOC-only and SOC + sublattice C_K cell is +2 (Φ < 9°) or 0 (Φ > 9°) plus 0.01-0.012 × a normal draw, and each sublattice-only cell is 0 + 0.012 × a normal draw at every Φ. Sheet 11b: each SOC-only and SOC + sublattice gap cell is a straight line in λ_I with a kink at Φ = 9° (9.3° for SOC + sublattice), plus 0.012 × a normal draw. The sublattice-only gap is |0.003 × draw| and the "Semenoff" gap is 0.35 + 0.008 × draw.
 - The sheets call these columns model results: "Computed valley Chern number C_K (it quantizes to +2 or 0 in the figure)" and "(DFT continuum model)". The paper cites Supplementary Fig. 11a for the phase boundary Φc ≈ 9° that assigns its devices to the topological or trivial regime. It does not say that noise was added.
-- The published Supplementary Fig. 11b plots the file's gap values: 75 of 75 measured markers are within ±0.004 meV of them. Supplementary Fig. 11a does not: its markers sit at exactly 2 and 0, while the file's cells are up to 0.0242 away from them.
+- The published Supplementary Fig. 11b plots the file's SOC-only, sublattice-only and SOC + sublattice gap values (the Semenoff column is not plotted): 75 of 75 measured markers are within ±0.004 meV of them. Supplementary Fig. 11a does not: its markers sit at exactly 2 and 0, while the file's cells are up to 0.0242 away from them.
 
 ## Paper
 
@@ -137,7 +137,7 @@ for i in range(31):
           round(gap_soc_sublattice[i], 5), round(gap_semenoff[i], 5), round(lam_I[i], 5))
 ```
 
-- **Sheet 11a, C_K.** Every cell is an integer (+2 below Φ = 9°, 0 above) plus normal noise with SD 0.012 (sublattice only) or 0.01 (the other two at Φ ≥ 10°). At Φ ≤ 8° the SOC-only and SOC + sublattice noise SD rises with Φ, as 0.01 × (0.8 + 0.025 Φ) and 0.01 × (1 + 0.025 Φ). These two formulas were found by search: they are the roundest that fit all 5 cells of each column (observations 4-5). They are less certain than the rest of the recipe, though the draws themselves are fixed by the other rows.
+- **Sheet 11a, C_K.** Every SOC-only and SOC + sublattice cell is an integer (+2 below Φ = 9°, 0 above) plus normal noise with SD 0.01 at Φ ≥ 10°. Every sublattice-only cell is 0 plus normal noise with SD 0.012, at all Φ. At Φ ≤ 8° the SOC-only and SOC + sublattice noise SD rises with Φ, as 0.01 × (0.8 + 0.025 Φ) and 0.01 × (1 + 0.025 Φ). These two formulas were found by search: they are the roundest that fit all 5 cells of each column (observations 4-5). They are less certain than the rest of the recipe, though the draws themselves are fixed by the other rows.
 - **Sheet 11b, gaps.** Subtract the draws and the SOC-only gap is exactly 5.5 × |λ_I − λ_I(9°)| below 9° and 0.3 × |λ_I − λ_I(9°)| above. SOC + sublattice uses slopes 5.39 and 0.315 with the kink at 9.3°. A grid search finds no other constants that reproduce all 31 cells (observation 6). At Φ = 9 the SOC-only value is −0.0104, and the sheet prints 0. The sublattice-only gap is the absolute value of normal noise, SD 0.003. The Semenoff gap is normal, mean 0.35 and SD 0.008.
 - **One program per sheet.** Each sheet uses one seed and consecutive draws with no gaps, in column order. In sheet 11b the Semenoff column (E) is drawn before SOC + sublattice (D).
 - The paper does not say that these values were simulated or that noise was added to the model results.
