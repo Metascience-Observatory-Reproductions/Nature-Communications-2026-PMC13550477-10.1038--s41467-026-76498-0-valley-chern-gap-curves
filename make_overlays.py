@@ -38,6 +38,10 @@ import pymupdf
 from PIL import Image
 from scipy import ndimage as nd
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "sources" / "41467_2026_76498_MOESM1_ESM.pdf"
 PAGE = 22                      # PDF page 23

@@ -318,6 +318,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and diff for every cell |
 | `checks.py` | supporting observations |
 | `make_overlays.py` | reads Supplementary Fig. 11, writes `figure_points.csv`, `figure_comparison.csv` and `overlays/` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_points.csv`, `figure_comparison.csv` | marker positions measured on the published figure, and the comparison counts |
 | `overlays/` | the two replots |
 | `screen/fig10/` | `rngdetect screen` output for `Source Data - Supplementary Fig10.xlsx` (no match) |
@@ -331,7 +332,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/41467_2026_76498_MOESM1_ESM.pdf (Supplementary Information, PMC13550477)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
